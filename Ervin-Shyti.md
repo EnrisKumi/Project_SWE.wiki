@@ -24,6 +24,7 @@ After this week meet my task was still to continue being familiar with typescrip
 
 ### **Week 05** ### 
 [18/04/2023]
+
 After the meeting my task was to implement with Faik the dynamodb stack that will work as our database for our application.
 ***
 
