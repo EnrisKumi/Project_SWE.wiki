@@ -44,6 +44,7 @@ For this week i will work with Fjoralb and Faik for the project documentation.
 
 ### **Week 08** ### 
 [09/05/2024]
+My tasks this week involved a lot of work, i had to implement a user details page and also the pagination for our application, also i worked with Faik again in the project documentation.
 ***
 
 ### **Week 09** ### 
