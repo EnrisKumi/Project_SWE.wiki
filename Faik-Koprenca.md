@@ -30,6 +30,8 @@ After the meeting my task was to implement with Ervin the dynamodb stack that wi
 
 ### **Week 06** ### 
 [25/04/2023]
+
+Midterm week, no tasks.
 ***
 
 ### **Week 07** ### 
