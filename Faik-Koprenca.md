@@ -1,5 +1,7 @@
 ### **Week 01** ### 
 [21/03/2023]
+
+Throughout the meeting, our team devoted considerable time and energy to brainstorming potential project topics. Through a collaborative and iterative process, we ultimately arrived at a unanimous decision to embark on the development of a social media application, highlighting its relevance and potential impact.
 ***
 
 ### **Week 02** ### 
