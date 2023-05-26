@@ -32,6 +32,8 @@ This week i was assigned to do a deep research on how we can implement a chat fe
 
 ### **Week 06** ### 
 [25/04/2023]
+
+Midterm week, no tasks.
 ***
 
 ### **Week 07** ### 
