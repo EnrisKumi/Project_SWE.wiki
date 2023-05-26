@@ -1,5 +1,7 @@
 ### **Week 01** ### 
 [21/03/2023]
+
+Our meeting centered on a thorough exploration of potential project themes, with the primary objective of narrowing down the most promising idea. After a thorough examination of several possibilities, we ultimately settled on the development of a social media app as the ideal choice for our project's core focus.
 ***
 
 ### **Week 02** ### 
