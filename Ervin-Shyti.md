@@ -48,7 +48,11 @@ This week after working last week with Faik and Enris i am able now to complete 
 
 ### **Week 09** ### 
 [16/05/2023]
+
+The backend for the chat was a little harder and got some unexpected use cases so also this week i will still continue to work with the backend of the chat.
 ***
 
 ### **Week 10** ### 
 [23/05/2023]
+
+The backend of the chat is finished and now i will contribute with the project documentation. 
