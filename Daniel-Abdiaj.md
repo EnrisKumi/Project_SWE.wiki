@@ -1,4 +1,4 @@
-### **Week 01** :heavy_check_mark: ### 
+### **Week 01** ###
 [21/03/2023]
 
 During the meeting, our team engaged in a comprehensive discussion regarding the project theme, focusing on the selection of a suitable topic. After careful consideration and extensive deliberation, we collectively decided to pursue the development of a social media application.
