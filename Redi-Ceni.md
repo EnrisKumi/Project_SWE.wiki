@@ -18,6 +18,10 @@ After this week meet we decided on some technologies and we choose to work with 
 
 ### **Week 04** ### 
 [11/04/2023]
+
+During the meeting, the team gathered to discuss and assign tasks for the development of our social media application. As part of the discussion, it was decided that my responsibility would be to create the user interface (UI) for the app.
+
+My task involves designing a visually appealing and user-friendly interface that aligns with the objectives and vision of the project. The UI will play a crucial role in engaging users and enhancing their experience while navigating through the app's features.
 ***
 
 ### **Week 05** ### 
