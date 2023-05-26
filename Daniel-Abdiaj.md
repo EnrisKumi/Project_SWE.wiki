@@ -7,6 +7,8 @@ During the meeting, our team engaged in a comprehensive discussion regarding the
 
 ### **Week 02** ### 
 [28/03/2023]
+
+After having been presented with some project requirements, we gathered to discuss them and divided the team with three people working on the frontend and 3 on the backend. I decided to join the frontend team.
 ***
 
 ### **Week 03** ### 
