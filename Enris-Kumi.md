@@ -30,6 +30,8 @@ This week i have to create the api stack which will be the base for our endpoint
 
 ### **Week 06** ### 
 [25/04/2023]
+
+Midterm week, no tasks.
 ***
 
 ### **Week 07** ### 
