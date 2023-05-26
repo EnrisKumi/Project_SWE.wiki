@@ -6,6 +6,8 @@ The meeting primarily revolved around the exploration of various project ideas, 
 
 ### **Week 02** ### 
 [28/03/2023]
+
+After having been presented with some project requirements, we gathered to discuss them and divided the team with three people working on the frontend and 3 on the backend. I decided to join the backend team.
 ***
 
 ### **Week 03** ### 
