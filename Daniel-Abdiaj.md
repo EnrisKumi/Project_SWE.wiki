@@ -55,3 +55,4 @@ This week with Enris we will implement the posts and in places where data takes 
 
 ### **Week 10** ### 
 [23/05/2023]
+For this week my main task is to fix bugs that can happen while testing the application.
