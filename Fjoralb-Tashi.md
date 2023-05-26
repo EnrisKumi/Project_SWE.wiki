@@ -6,6 +6,8 @@ At the heart of our meeting lay an in-depth discussion on the selection of a pro
 
 ### **Week 02** ### 
 [28/03/2023]
+
+After having been presented with some project requirements, we gathered to discuss them and divided the team with three people working on the frontend and 3 on the backend. I decided to join the frontend team.
 ***
 
 ### **Week 03** ### 
