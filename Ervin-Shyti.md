@@ -35,11 +35,14 @@ Midterm week, no tasks.
 
 ### **Week 07** ### 
 [02/05/2023]
+
 For this week i will work on some user diagrams and start to implement the backend of the chat application with the help of Enris and Faik.
 ***
 
 ### **Week 08** ### 
 [09/05/2024]
+
+This week after working last week with Faik and Enris i am able now to complete the backend for the chat so for this week this was my priority number one, if i have any more free time i will create some diagrams.
 ***
 
 ### **Week 09** ### 
