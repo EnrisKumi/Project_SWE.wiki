@@ -38,6 +38,8 @@ Midterm week, no tasks.
 
 ### **Week 07** ### 
 [02/05/2023]
+
+For this week i will work with Fjoralb and Faik for the project documentation.
 ***
 
 ### **Week 08** ### 
