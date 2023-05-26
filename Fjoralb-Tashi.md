@@ -44,11 +44,17 @@ For this week i will work with Faik and Redi for the project documentation.
 
 ### **Week 08** ### 
 [09/05/2024]
+
+This week i will implement the frontend part of the chat feature.
 ***
 
 ### **Week 09** ### 
 [16/05/2023]
+
+This week i will also continue to work on the frontend of the chat.
 ***
 
 ### **Week 10** ### 
 [23/05/2023]
+
+Frontend of the chat is finished and now i will work with Ervin for diagrams
