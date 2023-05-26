@@ -26,6 +26,8 @@ My task involves designing a visually appealing and user-friendly interface that
 
 ### **Week 05** ### 
 [18/04/2023]
+
+For this week me and Daniel had to implement the signup, login, signin and forget password pages and i decided to implement the signin and forget password page. 
 ***
 
 ### **Week 06** ### 
