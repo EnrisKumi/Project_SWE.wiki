@@ -1,5 +1,7 @@
 ### **Week 01** ### 
 [21/03/2023]
+
+Our meeting was characterized by a comprehensive exploration of diverse project ideas, each team member contributing their unique perspectives. After thorough analysis and insightful deliberation, we arrived at a unanimous decision to focus our efforts on developing a social media application, acknowledging its inherent value and wide-ranging possibilities.
 ***
 
 ### **Week 02** ### 
