@@ -48,7 +48,11 @@ After Enris finishes creating the models i will start implementing the necessary
 
 ### **Week 09** ### 
 [16/05/2023]
+
+Moslty this week i will be in charge of the documentation and that is my main task.
 ***
 
 ### **Week 10** ### 
 [23/05/2023]
+
+The documentation is almost over but we are giving it some small changes and we are ready to present.
