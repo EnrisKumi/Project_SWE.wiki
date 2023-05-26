@@ -36,6 +36,8 @@ Midterm week, no tasks.
 
 ### **Week 07** ### 
 [02/05/2023]
+
+continue with moderation job, and continue working on the backend development of the application.
 ***
 
 ### **Week 08** ### 
