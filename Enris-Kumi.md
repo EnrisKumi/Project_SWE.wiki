@@ -18,6 +18,8 @@ After this week meet we decided on some technologies and we choose to work with 
 
 ### **Week 04** ### 
 [11/04/2023]
+
+My task from the meetings was to have the role of the coordinator and to implement cognito login stack.
 ***
 
 ### **Week 05** ### 
