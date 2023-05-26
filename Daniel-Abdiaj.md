@@ -37,6 +37,8 @@ Midterm week, no tasks.
 
 ### **Week 07** ### 
 [02/05/2023]
+
+I will continue to work on the frontend part of the application, will have to implement the feed page.
 ***
 
 ### **Week 08** ### 
