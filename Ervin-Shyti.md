@@ -29,6 +29,8 @@ After the meeting my task was to implement with Faik the dynamodb stack that wil
 
 ### **Week 06** ### 
 [25/04/2023]
+
+Midterm week, no tasks.
 ***
 
 ### **Week 07** ### 
