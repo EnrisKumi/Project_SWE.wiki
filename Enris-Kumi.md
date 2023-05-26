@@ -54,3 +54,5 @@ For this week we decided to have a continuous and integration pipeline so i will
 
 ### **Week 10** ### 
 [23/05/2023]
+
+Mostly everything is done so i am working on documentation and user diagrams. 
