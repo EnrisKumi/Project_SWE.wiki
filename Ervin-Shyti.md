@@ -12,6 +12,8 @@ After having been presented with some project requirements, we gathered to discu
 
 ### **Week 03** ### 
 [03/04/2023]
+
+After this week meet we decided on some technologies and we choose to work with aws services, react js and material ui. For this week i will learn about typescript.
 ***
 
 ### **Week 04** ### 
