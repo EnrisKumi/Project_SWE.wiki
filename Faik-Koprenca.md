@@ -18,6 +18,8 @@ After this week meet we decided on some technologies and we choose to work with 
 
 ### **Week 04** ### 
 [11/04/2023]
+
+My task for this week was to do some research about aws amplify and implement it.
 ***
 
 ### **Week 05** ### 
