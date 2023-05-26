@@ -18,6 +18,10 @@ After this week meet we decided on some technologies and we choose to work with 
 
 ### **Week 04** ### 
 [11/04/2023]
+
+This week my primary task involved familiarizing myself with React components, a fundamental building block of the React library, which would enable me to contribute effectively to the development process. By understanding React components, their lifecycle, and their role in building dynamic user interfaces, I aimed to enhance the overall functionality and interactivity of our application.
+
+Furthermore, I was assigned the role of assisting Daniel in refining the draft for the user login and signup functionalities. This collaboration involved leveraging my knowledge of React components to contribute to the improvement of the UI design, as well as providing insights and suggestions to enhance the user experience
 ***
 
 ### **Week 05** ### 
