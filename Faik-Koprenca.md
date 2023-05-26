@@ -42,6 +42,8 @@ For this week i will work with Fjoralb and Redi for the project documentation.
 
 ### **Week 08** ### 
 [09/05/2024]
+
+After Enris finishes creating the models i will start implementing the necessary crud operations for comments, likes and follow and if i had time will continue to work on the project documentation.
 ***
 
 ### **Week 09** ### 
