@@ -25,6 +25,8 @@ My task for this week was to make a mock up draft for login and signup.
 
 ### **Week 05** ### 
 [18/04/2023]
+
+For this week me and Redi had to implement the signup, login, signin and forget password pages and i decided to implement the signup and login. 
 ***
 
 ### **Week 06** ### 
