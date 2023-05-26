@@ -1,5 +1,7 @@
 ### **Week 01** ### 
 [21/03/2023]
+
+The meeting primarily revolved around the exploration of various project ideas, with the aim of identifying a compelling concept. Following an in-depth exchange of thoughts and opinions, our consensus gravitated towards the creation of a social media platform as the focal point of our project endeavor.
 ***
 
 ### **Week 02** ### 
