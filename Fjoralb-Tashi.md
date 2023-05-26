@@ -26,6 +26,8 @@ Furthermore, I was assigned the role of assisting Daniel in refining the draft f
 
 ### **Week 05** ### 
 [18/04/2023]
+
+This week i was assigned to do a deep research on how we can implement a chat feature in our application.
 ***
 
 ### **Week 06** ### 
