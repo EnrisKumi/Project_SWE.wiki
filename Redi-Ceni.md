@@ -55,3 +55,5 @@ This week my main task was to finish the user details page, we added as a new fe
 
 ### **Week 10** ### 
 [23/05/2023]
+
+Most of the application frontend is finished so my main task is to revise the project documentation and work on it.
