@@ -24,6 +24,8 @@ My task for this week was to do some research about aws amplify and implement it
 
 ### **Week 05** ### 
 [18/04/2023]
+
+After the meeting my task was to implement with Ervin the dynamodb stack that will work as our database for our application.
 ***
 
 ### **Week 06** ### 
