@@ -31,6 +31,8 @@ For this week me and Redi had to implement the signup, login, signin and forget 
 
 ### **Week 06** ### 
 [25/04/2023]
+
+Midterm week, no tasks.
 ***
 
 ### **Week 07** ### 
