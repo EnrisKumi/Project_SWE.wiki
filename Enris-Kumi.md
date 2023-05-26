@@ -42,6 +42,8 @@ Continue with moderation job, and continue working on the backend development of
 
 ### **Week 08** ### 
 [09/05/2024]
+
+This week i need to create the models for user, comments, follow, posts, like, follow and join event, also i had to implement the necessary crud operations for the user, posts and join event.  
 ***
 
 ### **Week 09** ### 
