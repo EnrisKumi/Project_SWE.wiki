@@ -19,6 +19,8 @@ After this week meet we decided on some technologies and we choose to work with 
 
 ### **Week 04** ### 
 [11/04/2023]
+
+My task for this week was to make a mock up draft for login and signup. 
 ***
 
 ### **Week 05** ### 
