@@ -43,6 +43,8 @@ I will continue to work on the frontend part of the application, will have to im
 
 ### **Week 08** ### 
 [09/05/2024]
+
+This week my task was to implement the search and navbar for our application.
 ***
 
 ### **Week 09** ### 
