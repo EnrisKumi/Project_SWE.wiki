@@ -49,6 +49,8 @@ My tasks this week involved a lot of work, i had to implement a user details pag
 
 ### **Week 09** ### 
 [16/05/2023]
+
+This week my main task was to finish the user details page, we added as a new feature that a user can follow and unfollow a user so i had to implement the details after the user follows or is followed.
 ***
 
 ### **Week 10** ### 
