@@ -18,6 +18,8 @@ After this week meet we decided on some technologies and we choose to work with 
 
 ### **Week 04** ### 
 [11/04/2023]
+
+After this week meet my task was still to continue being familiar with typescript. Learning TypeScript will enable me to leverage its strong typing capabilities and enhance the overall reliability and maintainability of the codebase. By familiarizing myself with TypeScript's syntax, features, and best practices, I will be better equipped to develop robust and scalable UI components for our application.
 ***
 
 ### **Week 05** ### 
