@@ -1,5 +1,7 @@
 ### **Week 01** ### 
 [21/03/2023]
+
+At the heart of our meeting lay an in-depth discussion on the selection of a project theme. Our team explored numerous concepts, scrutinizing their feasibility and potential for success. After thorough deliberation, we unanimously agreed to undertake the creation of a social media app, recognizing its immense significance in today's digital landscape.
 ***
 
 ### **Week 02** ### 
