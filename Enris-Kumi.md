@@ -48,6 +48,8 @@ This week i need to create the models for user, comments, follow, posts, like, f
 
 ### **Week 09** ### 
 [16/05/2023]
+
+For this week we decided to have a continuous and integration pipeline so i will implement it using code pipeline, code build and code deploy as per amazon web services, for hosting we will have github as a source provider, when we push a commit to the main the cicd pipeline will start and deploy the application in cloudfront with a secure https domain. 
 ***
 
 ### **Week 10** ### 
