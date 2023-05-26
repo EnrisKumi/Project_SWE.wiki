@@ -49,6 +49,8 @@ This week my task was to implement the search and navbar for our application.
 
 ### **Week 09** ### 
 [16/05/2023]
+
+This week with Enris we will implement the posts and in places where data takes a little longer to arrive i will add a loading effect, also from the search when a user searches another user i will implement a component that shows the user info and profile photo.
 ***
 
 ### **Week 10** ### 
