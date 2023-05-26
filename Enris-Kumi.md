@@ -24,6 +24,8 @@ My task from the meetings was to have the role of the coordinator and to impleme
 
 ### **Week 05** ### 
 [18/04/2023]
+
+This week i have to create the api stack which will be the base for our endpoints in the future.
 ***
 
 ### **Week 06** ### 
